@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ARA 1169 Caregiver Plans logo">
+<rect width="240" height="240" rx="48" fill="#0c1405"/>
+<g fill="#2c4413"><circle cx="40" cy="40" r="3"/><circle cx="80" cy="40" r="3"/><circle cx="120" cy="40" r="3"/><circle cx="160" cy="40" r="3"/><circle cx="200" cy="40" r="3"/><circle cx="40" cy="80" r="3"/><circle cx="200" cy="80" r="3"/><circle cx="40" cy="120" r="3"/><circle cx="200" cy="120" r="3"/></g>
+<rect x="34" y="158" width="38" height="44" rx="8" fill="#4d7c0f"/>
+<rect x="82" y="128" width="38" height="74" rx="8" fill="#65a30d"/>
+<rect x="130" y="96" width="38" height="106" rx="8" fill="#84cc16"/>
+<rect x="178" y="62" width="38" height="140" rx="8" fill="#bef264"/>
+<path d="M197 38c-7-9-24-4-24 7 0 9 12 15 24 24 12-9 24-15 24-24 0-11-17-16-24-7z" fill="#a3e635" transform="translate(-24,-14) scale(0.92)"/>
+</svg>
