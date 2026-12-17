@@ -1,0 +1,13 @@
+{
+  "caregiverName": "Joao (example)",
+  "careRecipient": "his mother (example)",
+  "availabilityMinutesPerWeek": 480,
+  "daysPerWeek": 5,
+  "weeks": 8,
+  "maxWeeklyIncreasePct": 10,
+  "goals": [
+    { "id": "walks", "name": "Walks in the park", "category": "mobility", "currentMinutesPerWeek": 45, "targetMinutesPerWeek": 120, "sessionsPerWeek": 4, "priority": 1 },
+    { "id": "meals", "name": "Cooking together", "category": "meals", "currentMinutesPerWeek": 60, "targetMinutesPerWeek": 150, "sessionsPerWeek": 5, "priority": 1 },
+    { "id": "reading", "name": "Reading aloud", "category": "social", "currentMinutesPerWeek": 20, "targetMinutesPerWeek": 60, "sessionsPerWeek": 3, "priority": 2 }
+  ]
+}
